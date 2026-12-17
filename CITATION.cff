@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 type: software
 title: "Turn Back Time"
+repository-code: "https://github.com/linxinkenvie/turn-back-time"
+url: "https://linxinkenvie.github.io/research.html"
 message: "Please cite the software and identify the experimental version you used."
 authors:
   - given-names: Xinyu

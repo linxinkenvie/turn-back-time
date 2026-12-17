@@ -1,6 +1,6 @@
 # Turn Back Time
 
-**Xinyu Li** · Independent researcher · [Email](mailto:linxinkenvie@gmail.com) · [GitHub](https://github.com/linxinkenvie)
+**Xinyu Li** · Independent researcher · [Email](mailto:linxinkenvie@gmail.com) · [Project page](https://linxinkenvie.github.io/research.html) · [GitHub](https://github.com/linxinkenvie)
 
 Can a model teach an earlier version of itself to learn faster? Turn Back Time studies this question with **Lucy RT**, a small Transformer whose task weights and learning state can be reset separately.
 
