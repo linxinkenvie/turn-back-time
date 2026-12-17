@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 353" role="img" aria-labelledby="title desc">
+<title id="title">Early accuracy and input selection</title>
+<desc id="desc">Early accuracy increases with the number of relevant inputs retained. Three correct inputs are needed on average to exceed the unfiltered model.</desc>
+<rect width="850" height="353" rx="10" fill="#f2f5fb"/>
+<g font-family="Inter,Arial,sans-serif" fill="#1a2b44">
+<text x="36" y="40" font-size="20" font-weight="bold">Accuracy on a new task</text>
+<text x="814" y="40" text-anchor="end" font-size="13">Lucy RT · V15b · model M</text>
+<path stroke="#d9dfeb" d="M80 259.60H809"/>
+<text x="67" y="264.60" font-size="13" text-anchor="end">50%</text>
+<path stroke="#d9dfeb" d="M80 222.60H809"/>
+<text x="67" y="227.60" font-size="13" text-anchor="end">55%</text>
+<path stroke="#d9dfeb" d="M80 185.60H809"/>
+<text x="67" y="190.60" font-size="13" text-anchor="end">60%</text>
+<path stroke="#d9dfeb" d="M80 148.60H809"/>
+<text x="67" y="153.60" font-size="13" text-anchor="end">65%</text>
+<path stroke="#d9dfeb" d="M80 111.60H809"/>
+<text x="67" y="116.60" font-size="13" text-anchor="end">70%</text>
+<path stroke="#d9dfeb" d="M80 74.60H809"/>
+<text x="67" y="79.60" font-size="13" text-anchor="end">75%</text>
+<path d="M80 161.15H809" stroke="#536073" stroke-dasharray="5 5"/>
+<text x="91" y="151.15" font-size="13">All 12 inputs · 63.30%</text>
+<polyline fill="none" stroke="#214fb4" stroke-width="3.5" points="106,259.64 275,218.08 444,175.98 613,131.71 782,88.23"/>
+<circle cx="106" cy="259.64" r="6" fill="#214fb4" stroke="#fff" stroke-width="2"/>
+<text x="106" y="245.64" font-size="14" text-anchor="middle" fill="#214fb4" font-weight="bold">49.99%</text>
+<text x="106" y="292" text-anchor="middle" font-size="15">0</text>
+<circle cx="275" cy="218.08" r="6" fill="#214fb4" stroke="#fff" stroke-width="2"/>
+<text x="275" y="204.08" font-size="14" text-anchor="middle" fill="#214fb4" font-weight="bold">55.61%</text>
+<text x="275" y="292" text-anchor="middle" font-size="15">1</text>
+<circle cx="444" cy="175.98" r="6" fill="#214fb4" stroke="#fff" stroke-width="2"/>
+<text x="444" y="202.98" font-size="14" text-anchor="middle" fill="#214fb4" font-weight="bold">61.30%</text>
+<text x="444" y="292" text-anchor="middle" font-size="15">2</text>
+<circle cx="613" cy="131.71" r="6" fill="#214fb4" stroke="#fff" stroke-width="2"/>
+<text x="613" y="117.71" font-size="14" text-anchor="middle" fill="#214fb4" font-weight="bold">67.28%</text>
+<text x="613" y="292" text-anchor="middle" font-size="15">3</text>
+<circle cx="782" cy="88.23" r="6" fill="#214fb4" stroke="#fff" stroke-width="2"/>
+<text x="782" y="74.23" font-size="14" text-anchor="middle" fill="#214fb4" font-weight="bold">73.16%</text>
+<text x="782" y="292" text-anchor="middle" font-size="15">4</text>
+<text x="440" y="330" text-anchor="middle" font-size="15">Relevant inputs among the four kept</text>
+</g></svg>

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+type: software
+title: "Turn Back Time"
+message: "Please cite the software and identify the experimental version you used."
+authors:
+  - given-names: Xinyu
+    family-names: Li
+abstract: "Controlled studies of learner-state transfer, ongoing updates, and the use of persistent input structure in synthetic tasks."
+keywords:
+  - meta-learning
+  - neural networks
+  - model interpretability
+  - knowledge transfer
