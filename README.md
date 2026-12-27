@@ -6,6 +6,14 @@ Can a model teach an earlier version of itself to learn faster? Turn Back Time s
 
 This repository covers four studies on synthetic classification tasks. It includes the model code, CPU protocols, seed-level measurements, and scripts that rebuild the reported estimates. These are working research results. The experiments have yet to demonstrate recursive self-improvement.
 
+## Research transparency and safe release
+
+Our [six public commitments](docs/policy/en.md) apply across Turn Back Time from 27 December 2026. We invite scrutiny of our evidence, independent verification, safety audits, release decisions, disclosures of interests and correction history.
+
+[العربية](docs/policy/ar.md) · [中文](docs/policy/zh.md) · [English](docs/policy/en.md) · [Français](docs/policy/fr.md) · [Русский](docs/policy/ru.md) · [Español](docs/policy/es.md)
+
+[Report a replication result, raise a concern or suggest a correction](https://github.com/linxinkenvie/turn-back-time/issues/new). Please cite the study, commit or principle and describe what you observed. For sensitive concerns, [email the project lead privately](mailto:linxinkenvie@gmail.com) before sharing details.
+
 ## Start with the data
 
 From the repository root, run the following commands with Python 3.10 or newer. Rebuilding the tables uses only the Python standard library.
